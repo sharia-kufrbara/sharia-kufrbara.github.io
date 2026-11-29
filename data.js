@@ -136,6 +136,12 @@ window.COURSES = [
         ]
       },
       {
+        title: "تلخيص مادة الامتحان الشهري",
+        items: [
+          { kind: "summary", title: "تلخيص مادة الامتحان الشهري في السيرة النبوية: من مقدمة السيرة إلى الهجرة إلى الطائف", note: "دفتر طالب من دفعة سابقة · PDF · 17 صفحة · 15 موضوعًا بالترتيب مع أرقام الصفحات من فقه السيرة", url: "files/sira/sira-monthly-notebook.pdf" }
+        ]
+      },
+      {
         title: "تلخيصات فقه السيرة",
         items: [
           { kind: "summary", title: "تلخيص فقه السيرة للبوطي: مادة الامتحان الشهري (الشريحة 2)", note: "PDF · 14 صفحة", url: "files/sira/archive-monthly-part2-buti.pdf", arch: true },
@@ -169,6 +175,12 @@ window.COURSES = [
         title: "الغسل وأحكام الصلاة",
         items: [
           { kind: "summary", title: "مادة الامتحان الفصلي في فقه العبادات: من الاغتسال إلى الصلاة", note: "PDF · 30 صفحة", url: "files/fiqh-tahara-salah/archive-final-material.pdf", arch: true }
+        ]
+      },
+      {
+        title: "صلوات النوافل",
+        items: [
+          { kind: "homework", title: "صلوات النوافل: الكسوف، الاستسقاء، الخوف، الجنازة والتراويح", note: "وظيفة طالب: تلخيص ص 138-157 من فقه العبادات (1) · PDF · 7 صفحات", url: "files/fiqh-tahara-salah/nawafil-homework.pdf" }
         ]
       }
     ]
@@ -215,7 +227,23 @@ window.COURSES = [
       {
         title: "تلخيص المادة",
         items: [
-          { kind: "summary", title: "تلخيص محاضرات أحكام التجويد 1", note: "PDF · 18 صفحة", url: "files/tajwid-1/summary.pdf", arch: true }
+          { kind: "summary", title: "تلخيص محاضرات أحكام التجويد 1", note: "PDF · 18 صفحة", url: "files/tajwid-1/summary.pdf", arch: true },
+          { kind: "summary", title: "تلخيص كتاب المنير لامتحان الإجازة، وبذيله جداول لبعض الصفات للشيخ أيمن ريان", note: "مختصر جدًّا، للمراجعة قبل امتحان الإجازة · PDF · 25 صفحة", url: "files/tajwid-1/al-munir-ijaza-summary.pdf" }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: "nahw",
+    term: "y1s1",
+    title: "النحو والصرف",
+    blurb: "المصادر والمشتقات، المبني والمعرب، وعلامات الإعراب.",
+    topics: [
+      {
+        title: "مادة الامتحان الشهري",
+        items: [
+          { kind: "summary", title: "مادة امتحان النحو الشهري: علم الصرف، المبني، ومدخل إلى علامات الإعراب", note: "دفتر طالب من دفعة سابقة · PDF · 3 صفحات", url: "files/nahw/nahw-monthly.pdf" }
         ]
       }
     ]
