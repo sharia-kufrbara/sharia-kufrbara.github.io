@@ -102,9 +102,17 @@ window.COURSES = [
         ]
       },
       {
+        title: "تعريف الإيمان، أعلام العقيدة ومسالك المعرفة",
+        items: [
+          { kind: "podcast", title: "النطق بالشهادتين: ركن في الإيمان أم شرط؟ وأعلام العقيدة ومسالك اليقين", note: "16 دقيقة", url: "files/aqida-1/aalam-masalik-marifa.m4a", ai: true }
+        ]
+      },
+      {
         title: "الإيمان بالملائكة ووظائفهم",
         items: [
-          { kind: "summary", title: "تلخيص: وظائف الملائكة وأصنافهم", note: "PDF · 5 صفحات", url: "files/aqida-1/wazaif-al-malaika-summary.pdf", ai: true }
+          { kind: "summary", title: "تلخيص: وظائف الملائكة وأصنافهم", note: "PDF · 5 صفحات", url: "files/aqida-1/wazaif-al-malaika-summary.pdf", ai: true },
+          { kind: "podcast", title: "الكرام الكاتبون: كيف تُسجَّل الحسنات والسيئات", note: "14 دقيقة", url: "files/aqida-1/kiram-katibin.m4a", ai: true },
+          { kind: "podcast", title: "عالم الملائكة: التنظيم والوظائف", note: "14 دقيقة", url: "files/aqida-1/malaika-tanzim.m4a", ai: true }
         ]
       }
     ]
@@ -138,7 +146,9 @@ window.COURSES = [
       {
         title: "تلخيص مادة الامتحان الشهري",
         items: [
-          { kind: "summary", title: "تلخيص مادة الامتحان الشهري في السيرة النبوية: من مقدمة السيرة إلى الهجرة إلى الطائف", note: "دفتر طالب من دفعة سابقة · PDF · 17 صفحة · 15 موضوعًا بالترتيب مع أرقام الصفحات من فقه السيرة", url: "files/sira/sira-monthly-notebook.pdf" }
+          { kind: "summary", title: "تلخيص مادة الامتحان الشهري في السيرة النبوية: من مقدمة السيرة إلى الهجرة إلى الطائف", note: "دفتر طالب من دفعة سابقة · PDF · 17 صفحة · 15 موضوعًا بالترتيب مع أرقام الصفحات من فقه السيرة", url: "files/sira/sira-monthly-notebook.pdf" },
+          { kind: "book", title: "أطلس الدراسات في السيرة النبوية: أسهل طريقة لحفظ مادة السيرة", note: "PDF · 58 لوحة مصوّرة مع مفاتيح حفظ وأسئلة سريعة وإجاباتها", url: "files/sira/atlas-sira.pdf", ai: true },
+          { kind: "podcast", title: "فقه السيرة كنموذج استراتيجي لبناء القادة", note: "27 دقيقة · مراجعة مادة الامتحان الشهري", url: "files/sira/fiqh-sira-qada.m4a", ai: true }
         ]
       },
       {
