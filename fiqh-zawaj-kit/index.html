@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فقه الزواج والطلاق · ملخص الامتحان التفاعلي</title>
+<title>فقه الزواج والطلاق · عرض تفاعلي لمادة الامتحان</title>
 <meta name="description" content="ملخص تفاعلي لكل مادة امتحان فقه الزواج والطلاق، محاضرة محاضرة، مع اختبارات ومقارنات. كلية العلوم الشرعية كفر برا.">
 <link rel="icon" href="../logo.png">
 <meta property="og:image" content="https://sharia-kufrbara.github.io/logo.png">
@@ -651,17 +651,25 @@ footer{text-align:center;color:var(--mute);font-size:.88rem;padding:20px 16px 40
   <div class="card">
     <h4>أولًا: أن تكون بألفاظ معيّنة</h4>
     <p>المادة 7: بالألفاظ الصريحة كالإنكاح والتزويج، وللعاجز بكتابته أو إشارته المعلومة.</p>
+  </div>
+  <div class="card">
     <h4>ثانيًا: أن تدل على الدوام والتنجيز</h4>
     <ul>
       <li><b>الدوام:</b> إذا كانت الصيغة <b>مطلقة</b>. وما لا يدل على الدوام: التزويج المؤقت أو بطريق المتعة.</li>
       <li><b>التنجيز:</b> إذا كان الإيجاب والقبول بصيغة <b>الماضي</b> («زوّجتك» · «قبلت»)، وهي <b>أقوى الصيغ</b>. ويجوز أن يكون أحد اللفظين بصيغة المضارع أو الأمر.</li>
     </ul>
     <div class="law jo"><span class="tag">⚖️ الأردني · المادة 9</span><p>«لا ينعقد الزواج <b>المضاف إلى المستقبل</b> ولا <b>المعلّق على شرط غير متحقق</b>.» فإن كان الشرط متحققًا فالنكاح صحيح.</p></div>
+  </div>
+  <div class="card">
     <h4>ثالثًا: موافقة القبول للإيجاب من كل وجه</h4>
     <p>إن اختلفا لم يصح النكاح.</p>
+  </div>
+  <div class="card">
     <h4>رابعًا: الموالاة بين الإيجاب والقبول</h4>
     <p>ألا يتراخى القبول عن الإيجاب. قال <b>النووي</b>: تشترط الموالاة على الفور، ولا يضر الفصل اليسير، ويضر الطويل.</p>
     <p>القانون الأردني <span class="hide">لم يشترط الفورية</span>، بل اشترط أن يتم الإيجاب والقبول في <b>مجلس واحد</b> (المادة 6)، متابعًا <b>الحنفية والحنابلة</b>: فإن وقع التفرق بعد الإيجاب وقبل القبول لم يصح العقد.</p>
+  </div>
+  <div class="card">
     <h4>خامسًا: ألا يعود الموجب عن إيجابه قبل قبول الآخر</h4>
     <p>قال النووي: إذا وُجد أحد شقّي العقد فلا بد من إصراره عليه حتى يوجد الشق الآخر، فلو رجع عنه <b>لغا العقد</b>.</p>
   </div>
@@ -1301,6 +1309,57 @@ footer{text-align:center;color:var(--mute);font-size:.88rem;padding:20px 16px 40
 </main>
 <footer>كلية العلوم الشرعية · كفر برا · مادة فقه الزواج والطلاق (أحوال شخصية) · ملخص للمراجعة، والمرجع هو المحاضرات وكتاب التدريس. <a href="../">العودة إلى مكتبة الكلية</a></footer>
 
+<style>
+/* ===== deck layout ===== */
+html,body{height:100%;overflow:hidden}
+nav.tabs{position:fixed;top:0;inset-inline:0}
+nav.tabs a{cursor:pointer}
+#deck{position:fixed;top:52px;bottom:62px;inset-inline:0;overflow:hidden}
+.slide{position:absolute;inset:0;overflow-y:auto;display:none;padding:22px 18px 30px;scrollbar-width:thin}
+.slide.on{display:block;animation:sin .5s cubic-bezier(.2,.7,.2,1)}
+.slide.on.back{animation-name:sback}
+@keyframes sin{from{opacity:0;transform:translateX(-60px)}}
+@keyframes sback{from{opacity:0;transform:translateX(60px)}}
+.slide .inner{max-width:1000px;margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center}
+.slide.on .inner>*{animation:up .55s both;animation-delay:calc(var(--i,0)*90ms + 120ms)}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.slide{font-size:clamp(17px,1.35vw,21px)}
+.slide h3.t{font-size:clamp(1.7rem,3.2vw,2.5rem);margin-top:0}
+.slide h3.t .n{width:44px;height:44px;font-size:1.15rem}
+.slide .lhead{padding:28px}
+.slide.title .lhead h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+.slide.title .inner{justify-content:center}
+.slide.title .lhead{border-top:8px solid var(--blue)}
+/* cover */
+.slide.cover{padding:0;background:linear-gradient(160deg,var(--deep),#0b2240)}
+.slide.cover .inner{max-width:none;margin:0}
+.slide.cover header.top{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:30px 6vw}
+.slide.cover .hero h1{font-size:clamp(2.8rem,8vw,6rem)}
+.slide.cover .hero p{font-size:clamp(1.05rem,1.8vw,1.35rem)}
+.big-start{margin-top:26px;font-size:1.15rem;padding:13px 30px;background:#7FD3F5;color:#0E2A4A;display:block}
+.endcard{color:#fff;text-align:center;padding:40px 20px}
+.endcard h2{font-family:var(--display);font-size:clamp(2.4rem,7vw,5rem);margin:0 0 6px}
+.endcard p{color:#C9D9EA;margin:0 0 20px}
+.endcard .qbtn{background:#7FD3F5;color:#0E2A4A}
+/* question slides */
+.slide.qslide .q{font-size:1.1em;padding:22px}
+.slide.qslide .q .qt{font-size:1.15em}
+.slide.qslide .q button.o{padding:12px 16px;margin:8px 0}
+/* controls */
+#ctrl{position:fixed;bottom:0;inset-inline:0;height:62px;display:flex;align-items:center;gap:8px;padding:8px 12px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:45}
+#ctrl button{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:1.25rem;cursor:pointer;color:var(--ink)}
+#ctrl #next{background:var(--blue);border-color:var(--blue);color:#fff;width:58px}
+#ctrl #drill2.on{background:#7FD3F5;border-color:#7FD3F5}
+#ctrl .mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+#ctrl .track{width:100%;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+#ctrl .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sky),var(--blue));transition:width .4s}
+#ctrl #cnt{font-size:.85rem;color:var(--mute);font-weight:600}
+#bar{display:none}
+.slide.measure{display:block!important;visibility:hidden}
+@media (max-width:640px){.slide{padding:16px 12px 24px}.slide .lhead{padding:18px}#deck{top:50px}}
+@media (prefers-reduced-motion:reduce){.slide.on,.slide.on .inner>*{animation:none}}
+</style>
+
 <script>
 /* ---------- quiz bank: [lecture, question, options, correct index, explanation] ---------- */
 const Q = [
@@ -1394,76 +1453,143 @@ const Q = [
 ];
 
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const PAGES=["home","m1","m2","m3","m4","m5","x1","x2","x3","tables","quiz"];
-const STUDY=["m1","m2","m3","m4","m5","x1","x2","x3"];
-const NAMES={m1:"م1 الخطبة",m2:"م2 الزواج والأهلية",m3:"م3 الولاية",m4:"م4 عقد النكاح",m5:"م5 أنواع العقود والحقوق",x1:"اللعان والإيلاء",x2:"الخلع",x3:"العدة",tables:"جداول المقارنة",quiz:"الاختبار الشامل",home:"الرئيسية"};
-let done=JSON.parse(localStorage.getItem("fzt-done")||"[]");
 
-/* ---------- quiz rendering ---------- */
+/* ================= DECK: turns every section into slides, one idea per slide ================= */
+const CH=[["m1","المحاضرة 1"],["m2","المحاضرة 2"],["m3","المحاضرة 3"],["m4","المحاضرة 4"],["m5","المحاضرة 5"],["x1","قراءة ذاتية"],["x2","قراءة ذاتية"],["x3","قراءة ذاتية"],["tables","مراجعة"]];
+const XRE={x1:/لعان|إيلاء|الإيلاء|اللعان|هلال|يطأ/,x2:/خلع|الخلع|المخالعة/,x3:/عدة|القرء|اليأس|معتدة|الحامل|المطلقة قبل/};
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
-function renderQuiz(box,items,title){
-  box.innerHTML="";
-  let right=0,answered=0;
-  const head=document.createElement("div");head.className="qhead";
-  head.innerHTML=`<h3 class="t" style="margin:0">📝 ${title}</h3><span class="score">0 / ${items.length}</span>`;
-  box.appendChild(head);
-  const score=head.querySelector(".score");
-  items.forEach((it,k)=>{
-    const [l,q,opts,a,ex]=it;
-    const d=document.createElement("div");d.className="q";
-    d.innerHTML=`<div class="qt"><small>${k+1}.</small>${q}</div>`;
-    const order=shuffle(opts.map((o,i)=>i));
-    order.forEach(i=>{
-      const b=document.createElement("button");b.className="o";b.textContent=opts[i];
-      b.onclick=()=>{
-        if(d.classList.contains("answered"))return;
-        d.classList.add("answered");answered++;
-        $$("button.o",d).forEach(x=>x.disabled=true);
-        if(i===a){b.classList.add("right");right++;}
-        else{b.classList.add("wrong");$$("button.o",d)[order.indexOf(a)].classList.add("right");}
-        score.textContent=`${right} / ${items.length}`;
-        if(answered===items.length){
-          const r=document.createElement("div");r.className="key";r.style.marginTop="14px";
-          r.innerHTML=`النتيجة: ${right} من ${items.length}. ${right/items.length>=.8?"ممتاز، بالتوفيق في الامتحان! 🎉":"راجع الأسئلة الحمراء، ثم أعد الاختبار."} <button class="qbtn ghost" style="margin-inline-start:8px">إعادة بترتيب جديد</button>`;
-          r.querySelector("button").onclick=()=>renderQuiz(box,shuffle(items),title);
-          box.appendChild(r);
-          if(right/items.length>=.8)confetti();
-        }
-      };
-      d.appendChild(b);
-    });
-    const e=document.createElement("div");e.className="ex";e.textContent="✔ "+ex;d.appendChild(e);
-    box.appendChild(d);
+
+function questionCard(it,label){
+  const [l,q,opts,a,ex]=it;
+  const d=document.createElement("div");d.className="q";
+  d.innerHTML=`<div class="qt"><small>${label}</small>${q}</div>`;
+  const order=shuffle(opts.map((o,i)=>i));
+  order.forEach(i=>{
+    const b=document.createElement("button");b.className="o";b.textContent=opts[i];
+    b.onclick=e=>{
+      e.stopPropagation();
+      if(d.classList.contains("answered"))return;
+      d.classList.add("answered");
+      $$("button.o",d).forEach(x=>x.disabled=true);
+      if(i===a){b.classList.add("right");confetti(35);}
+      else{b.classList.add("wrong");$$("button.o",d)[order.indexOf(a)].classList.add("right");}
+    };
+    d.appendChild(b);
   });
+  const e=document.createElement("div");e.className="ex";e.textContent="✔ "+ex;d.appendChild(e);
+  return d;
 }
 
-/* ---------- per-page extras: quiz, done button, pager ---------- */
-STUDY.forEach((id,i)=>{
+const slides=[], chapterStart={};
+const deck=document.createElement("div");deck.id="deck";
+function addSlide(nodes,{chap="",kind=""}={}){
+  const s=document.createElement("div");s.className="slide "+kind;s.dataset.chap=chap;
+  const inner=document.createElement("div");inner.className="inner";
+  nodes.forEach(n=>inner.appendChild(n));
+  [...inner.children].forEach((c,i)=>c.style.setProperty("--i",Math.min(i,12)));
+  s.appendChild(inner);deck.appendChild(s);slides.push(s);return s;
+}
+
+// cover
+const hdr=$("header.top");
+const cover=addSlide([hdr],{kind:"cover"});
+const startBtn=document.createElement("button");startBtn.className="qbtn big-start";startBtn.textContent="ابدأ العرض ←";startBtn.onclick=()=>go(1);
+hdr.querySelector(".hero").appendChild(startBtn);
+
+// agenda (lecture cards + law colours)
+const home=$("#home");const homeH=[...home.querySelectorAll("h3.t")];
+const agenda=[...home.querySelectorAll("h3.t, .grid")].slice(0,4);
+const ag=document.createElement("div");ag.className="lhead";ag.innerHTML=`<span class="num">خريطة العرض</span><h2>ماذا سنراجع؟</h2><div class="oneline">5 محاضرات ثم 3 مواضيع للقراءة الذاتية، وبعد كل قسم أسئلة. اضغط على أي بطاقة للانتقال إليها.</div>`;
+addSlide([ag,...agenda]);
+const lg=homeH[3], leg=home.querySelector(".legend"), keyHome=home.querySelector(".key");
+addSlide([lg,leg,keyHome]);
+
+// each chapter: title slide, then one slide per heading, then question slides
+CH.forEach(([id,tag])=>{
   const sec=$("#"+id);
-  const items=Q.filter(q=>id.startsWith("x")?(q[0]==="x"&&{x1:/لعان|إيلاء|الإيلاء|اللعان|هلال|يطأ/,x2:/خلع|الخلع|المخالعة/,x3:/عدة|القرء|اليأس|معتدة|الحامل|المطلقة قبل/}[id].test(q[1])):q[0]===id);
-  if(items.length){const box=document.createElement("div");box.className="quiz";sec.appendChild(box);renderQuiz(box,items,"اختبر نفسك في هذا القسم");}
-  const btn=document.createElement("button");btn.className="donebtn";btn.dataset.l=id;sec.appendChild(btn);
-  btn.onclick=()=>{done=done.includes(id)?done.filter(x=>x!==id):[...done,id];localStorage.setItem("fzt-done",JSON.stringify(done));syncDone();if(done.includes(id))confetti(40);};
-  const pg=document.createElement("div");pg.className="pager";
-  const prev=PAGES[PAGES.indexOf(id)-1],next=PAGES[PAGES.indexOf(id)+1];
-  pg.innerHTML=`<a href="#${prev}">→ ${NAMES[prev]}</a><a href="#${next}">${NAMES[next]} ←</a>`;
-  sec.appendChild(pg);
+  const kids=[...sec.children];
+  let cur=[], first=true;
+  const flush=()=>{if(!cur.length)return;const s=addSlide(cur,{chap:id,kind:first?"title":""});if(first)chapterStart[id]=slides.indexOf(s);first=false;cur=[];};
+  kids.forEach(k=>{if(k.matches("h3.t"))flush();cur.push(k);});
+  flush();
+  const qs=Q.filter(q=>id.startsWith("x")?(q[0]==="x"&&XRE[id].test(q[1])):q[0]===id);
+  qs.forEach((it,k)=>{
+    const h=document.createElement("h3");h.className="t";h.innerHTML=`<span class="n">؟</span>اختبر نفسك · سؤال ${k+1} من ${qs.length}`;
+    addSlide([h,questionCard(it,"")],{chap:id,kind:"qslide"});
+  });
 });
-function syncDone(){
-  $$(".donebtn").forEach(b=>{const on=done.includes(b.dataset.l);b.classList.toggle("is",on);b.textContent=on?"✔ أنهيت مراجعة هذا القسم (اضغط للإلغاء)":"أنهيت مراجعة هذا القسم ✔";});
-  $$("nav.tabs a").forEach(a=>{const p=a.dataset.p;let ck=a.querySelector(".ck");if(done.includes(p)){if(!ck){ck=document.createElement("span");ck.className="ck";ck.textContent="✔";a.appendChild(ck)}}else if(ck)ck.remove();});
-  $$(".lcard[data-l]").forEach(c=>{let d=c.querySelector(".done");if(done.includes(c.dataset.l)){if(!d){d=document.createElement("span");d.className="done";d.textContent="✔ تمت";c.appendChild(d)}}else if(d)d.remove();});
-  const n=STUDY.filter(x=>done.includes(x)).length;
-  $("#progBar").style.width=(n/STUDY.length*100)+"%";
-  $("#progTxt").textContent=n===STUDY.length?"أنهيت كل الأقسام. جرّب الاختبار الشامل!":`أنهيت ${n} من ${STUDY.length} أقسام. اضغط «أنهيت مراجعة هذا القسم» في آخر كل قسم.`;
+// lecture cards jump to chapter
+$$(".lcard").forEach(a=>{const id=a.getAttribute("href").slice(1);a.onclick=e=>{e.preventDefault();go(id==="quiz"?slides.length-2:chapterStart[id]);};});
+
+// full exam + ending
+const qh=document.createElement("div");qh.className="lhead";qh.innerHTML=`<span class="num">الختام</span><h2>الاختبار الشامل</h2><div class="oneline">${Q.length} سؤالًا من كل المادة بترتيب عشوائي. أجب ثم اقرأ الشرح.</div>`;
+const big=document.createElement("div");big.id="bigQuiz";
+shuffle(Q).forEach((it,k)=>big.appendChild(questionCard(it,(k+1)+".")));
+chapterStart.quiz=slides.length;addSlide([qh,big],{chap:"quiz"});
+const end=document.createElement("div");end.className="endcard";end.innerHTML=`<h2>بالتوفيق والنجاح في الامتحان</h2><p>كلية العلوم الشرعية · كفر برا</p><button class="qbtn">العودة إلى البداية</button>`;
+end.querySelector("button").onclick=()=>go(0);
+addSlide([end],{kind:"cover end"});
+
+$("main").remove();$("footer").remove();
+document.body.appendChild(deck);
+// split slides that do not fit the screen into "continued" slides
+function fits(s){s.classList.add("measure");const ok=s.scrollHeight<=s.clientHeight+4;s.classList.remove("measure");return ok}
+for(let i=0;i<slides.length;i++){
+  const s=slides[i];if(s.classList.contains("cover")||s.classList.contains("qslide"))continue;
+  const inner=s.firstChild;if(fits(s))continue;
+  const moved=[];
+  while(!fits(s)&&inner.children.length>2){moved.unshift(inner.lastElementChild);inner.lastElementChild.remove();}
+  if(!moved.length)continue;
+  const h=inner.querySelector(":scope>h3.t,:scope>.lhead h2");
+  const nodes=[];
+  if(h){const c=document.createElement("h3");c.className="t";c.innerHTML=(h.matches("h3")?h.innerHTML:h.textContent)+' <small style="font-size:.55em;color:var(--mute)">(تابع)</small>';nodes.push(c);}
+  const ns=document.createElement("div");ns.className="slide";ns.dataset.chap=s.dataset.chap;
+  const ni=document.createElement("div");ni.className="inner";[...nodes,...moved].forEach(n=>ni.appendChild(n));
+  [...ni.children].forEach((c,k)=>c.style.setProperty("--i",Math.min(k,12)));
+  ns.appendChild(ni);s.after(ns);slides.splice(i+1,0,ns);
 }
-syncDone();
+Object.keys(chapterStart).forEach(k=>chapterStart[k]=slides.findIndex(s=>s.dataset.chap===k));
 
-/* ---------- big quiz ---------- */
-function bigQuiz(f){renderQuiz($("#bigQuiz"),shuffle(Q.filter(q=>f==="all"||q[0]===f)),f==="all"?`كل الأسئلة (${Q.length})`:"أسئلة "+(f==="x"?"المواضيع الإضافية":"المحاضرة "+f.slice(1)))}
-$$("#quizFilter button").forEach(b=>b.onclick=()=>{$$("#quizFilter button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");bigQuiz(b.dataset.f)});
-bigQuiz("all");
+// controls
+const nav=$("nav.tabs");document.body.insertBefore(nav,deck);
+$$("a",nav).forEach(a=>{const p=a.dataset.p;a.onclick=e=>{e.preventDefault();go(p==="home"?0:chapterStart[p]);};});
+const bar=document.createElement("div");bar.id="ctrl";
+bar.innerHTML=`<button id="prev" aria-label="السابق">→</button><div class="mid"><div class="track"><i id="trk"></i></div><span id="cnt"></span></div><button id="drill2" title="يخفي الأجوبة المهمة، اضغط على كل جواب لكشفه">🧠</button><button id="fs" title="ملء الشاشة">⛶</button><button id="next" aria-label="التالي">←</button>`;
+document.body.appendChild(bar);
+$("#drillBtn").remove();
 
+let idx=-1;
+function go(n,dir){
+  n=Math.max(0,Math.min(slides.length-1,n|0));
+  if(n===idx)return;
+  const back=dir!==undefined?dir<0:n<idx;
+  slides.forEach((s,i)=>{s.classList.toggle("on",i===n);s.classList.toggle("back",i===n&&back)});
+  slides[n].scrollTop=0;idx=n;
+  $("#cnt").textContent=`شريحة ${n+1} من ${slides.length}`;
+  $("#trk").style.width=((n+1)/slides.length*100)+"%";
+  const ch=slides[n].dataset.chap||"home";
+  $$("a",nav).forEach(a=>a.classList.toggle("on",a.dataset.p===ch));
+  $("a.on",nav)?.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"});
+  slides[n].querySelectorAll(".chain").forEach(c=>{c.classList.remove("in");void c.offsetWidth;c.classList.add("in")});
+  history.replaceState(null,"","#"+(n+1));
+}
+$("#next").onclick=()=>go(idx+1);
+$("#prev").onclick=()=>go(idx-1);
+$("#drill2").onclick=e=>{document.body.classList.toggle("drill");e.currentTarget.classList.toggle("on");$$(".hide.shown").forEach(h=>h.classList.remove("shown"))};
+$("#fs").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
+addEventListener("keydown",e=>{
+  if(e.target.closest("input,textarea"))return;
+  if(["ArrowLeft","PageDown"," ","Enter"].includes(e.key)){e.preventDefault();go(idx+1)}
+  else if(["ArrowRight","PageUp","Backspace"].includes(e.key)){e.preventDefault();go(idx-1)}
+  else if(e.key==="Home")go(0);else if(e.key==="End")go(slides.length-1);
+  else if(e.key==="Escape"&&document.fullscreenElement)document.exitFullscreen();
+  else if(e.key==="f"||e.key==="F")$("#fs").click();
+});
+let tx=null,ty=null;
+deck.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+deck.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(idx+(dx>0?1:-1));tx=null},{passive:true});
+document.addEventListener("click",e=>{const h=e.target.closest(".hide");if(h&&document.body.classList.contains("drill"))h.classList.toggle("shown")});
+go((parseInt(location.hash.slice(1))||1)-1);
 /* ---------- widgets ---------- */
 function widget(id,fn){
   const w=$("#"+id);if(!w)return;const sel={};
@@ -1483,31 +1609,6 @@ widget("aqdW",(s,b)=>s.a==="b"?`🟥 <b>باطل</b> (الأردني م30): ${b.
 widget("mahrW",s=>({death:"💰 <b>المهر كاملًا</b> (م83).",after:"💰 <b>المهر كاملًا</b> (م83).",before:"½ <b>نصف المهر المسمّى</b> (م83).",her:"🚫 <b>يسقط المهر كله</b> (م83).",nosamm:"⚖️ <b>مهر المثل</b> (م84).",nosamm0:"🎁 <b>المتعة</b> حسب العرف، لا تتجاوز نصف المهر (م84).",fasidS:"⚖️ <b>الأقل من المسمّى ومهر المثل</b> (م85).",fasidN:"⚖️ <b>مهر المثل بالغًا ما بلغ</b> (م85).",fasid0:"🚫 <b>لا يلزم المهر أصلًا</b> (م85).",batil:"🚫 <b>لا مهر</b>: الباطل لا يفيد حكمًا أصلًا (م75)."})[s.m]);
 widget("iddaW",s=>({pre:"🚫 <b>لا عدة</b> (الأحزاب 49).",haid:"🔄 <b>ثلاثة قروء</b> (حيض عند الحنفية، طهر عند المالكية والشافعية).",yaes:"📅 <b>ثلاثة أشهر</b>.",inq:"⏳ مختلف فيه: رأيٌ أنها تتربص <b>9 أشهر ثم 3 أشهر = سنة</b>.",wafat:"🖤 <b>أربعة أشهر وعشرة أيام</b> مع الإحداد.",haml:"👶 <b>بوضع الحمل</b>، ولو بعد أيام (قصة سبيعة)."})[s.i]);
 
-/* ---------- routing ---------- */
-function show(){
-  const id=(location.hash||"#home").slice(1);
-  const page=PAGES.includes(id)?id:(document.getElementById(id)?.closest("section.page")?.id||"home");
-  $$("section.page").forEach(s=>s.classList.toggle("on",s.id===page));
-  $$("nav.tabs a").forEach(a=>a.classList.toggle("on",a.dataset.p===page));
-  $("nav.tabs a.on")?.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"});
-  if(PAGES.includes(id))window.scrollTo({top:0}); else document.getElementById(id)?.scrollIntoView();
-  observe();
-}
-addEventListener("hashchange",show);
-
-/* ---------- reveal on scroll ---------- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
-function observe(){$$("section.page.on .card,section.page.on .law,section.page.on .vs,section.page.on .tw,section.page.on .key,section.page.on .note,section.page.on .widget,section.page.on .big,section.page.on .timeline .ev,section.page.on .ladder div,section.page.on .chain,section.page.on .self,section.page.on .lcard").forEach(el=>{if(!el.classList.contains("in")){el.classList.add("reveal");io.observe(el)}})}
-// stagger the wali chain
-$$(".chain").forEach(c=>[...c.children].forEach((el,i)=>el.style.animationDelay=(i*.09)+"s"));
-
-/* ---------- drill mode ---------- */
-$("#drillBtn").onclick=e=>{document.body.classList.toggle("drill");e.currentTarget.classList.toggle("on");$$(".hide.shown").forEach(h=>h.classList.remove("shown"))};
-document.addEventListener("click",e=>{const h=e.target.closest(".hide");if(h&&document.body.classList.contains("drill"))h.classList.toggle("shown")});
-
-/* ---------- scroll progress ---------- */
-addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.transform=`scaleX(${h.scrollTop/((h.scrollHeight-h.clientHeight)||1)})`},{passive:true});
-
 /* ---------- confetti ---------- */
 function confetti(n=120){
   if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
@@ -1516,7 +1617,6 @@ function confetti(n=120){
   const ps=Array.from({length:n},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.3,vx:(Math.random()-.5)*4,vy:2+Math.random()*4,r:4+Math.random()*5,c:cols[Math.random()*cols.length|0],a:Math.random()*6}));
   let t=0;(function f(){x.clearRect(0,0,c.width,c.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.a+=.1;x.fillStyle=p.c;x.beginPath();x.ellipse(p.x,p.y,p.r,p.r*.5,p.a,0,7);x.fill()});if(++t<160)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})();
 }
-show();
 </script>
 </body>
 </html>

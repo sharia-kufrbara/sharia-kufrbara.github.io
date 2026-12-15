@@ -204,7 +204,7 @@ window.COURSES = [
       {
         title: "مادة الامتحان",
         items: [
-          { kind: "interactive", title: "موقع المراجعة: كل مادة الامتحان محاضرة محاضرة، مع مقارنات واختبارات", note: "صفحة تفاعلية · 5 محاضرات و3 مواضيع", url: "fiqh-zawaj-kit/index.html", ai: true },
+          { kind: "interactive", title: "عرض تفاعلي: كل مادة الامتحان محاضرة محاضرة، مع مقارنات وأسئلة", note: "عرض تفاعلي شريحة شريحة · 5 محاضرات و3 مواضيع", url: "fiqh-zawaj-kit/index.html", ai: true },
           { kind: "card", title: "مادة امتحان أول نصفية (19.12.2026): العناوين وأرقام الصفحات", note: "صورة", url: "files/fiqh-zawaj-talaq/card-exam-scope.jpg", ai: true }
         ]
       },
