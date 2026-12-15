@@ -204,7 +204,26 @@ window.COURSES = [
       {
         title: "مادة الامتحان",
         items: [
+          { kind: "interactive", title: "موقع المراجعة: كل مادة الامتحان محاضرة محاضرة، مع مقارنات واختبارات", note: "صفحة تفاعلية · 5 محاضرات و3 مواضيع", url: "fiqh-zawaj-kit/index.html", ai: true },
           { kind: "card", title: "مادة امتحان أول نصفية (19.12.2026): العناوين وأرقام الصفحات", note: "صورة", url: "files/fiqh-zawaj-talaq/card-exam-scope.jpg", ai: true }
+        ]
+      },
+      {
+        title: "عروض المحاضرات (القاضي محمد رشيد زبدة)",
+        items: [
+          { kind: "slides", title: "المحاضرة 1: الأحوال الشخصية والخطبة", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/lecture-1-khitba.pptx" },
+          { kind: "slides", title: "المحاضرة 2: تعريف الزواج وحكمه والأهلية", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/lecture-2-zawaj-ahliya.pptx" },
+          { kind: "slides", title: "المحاضرة 3: الولاية في الزواج وعضل الولي", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/lecture-3-wilaya.pptx" },
+          { kind: "slides", title: "المحاضرة 4: عقد النكاح، الشهود، التسجيل والشروط", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/lecture-4-aqd-nikah.pptx" },
+          { kind: "slides", title: "المحاضرة 5: أنواع عقود الزواج وحقوق الزوجين", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/lecture-5-anwa-huquq.pptx" }
+        ]
+      },
+      {
+        title: "مواضيع للدراسة الذاتية (عروض الطلاب)",
+        items: [
+          { kind: "slides", title: "اللعان والإيلاء", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/topic-lian-ila.pptx" },
+          { kind: "slides", title: "أحكام الخلع في الفقه والقانون", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/topic-khul.pptx" },
+          { kind: "slides", title: "العدة الشرعية: أحكامها وآثارها", note: "PowerPoint", url: "files/fiqh-zawaj-talaq/topic-idda.pptx" }
         ]
       },
       {
